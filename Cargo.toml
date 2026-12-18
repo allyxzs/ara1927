@@ -1,0 +1,18 @@
+[package]
+name = "ara1927"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1927 Mocktail and Juice Builder - alcohol-free drinks and juice blends builder, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1927"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1927"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+debug = false
