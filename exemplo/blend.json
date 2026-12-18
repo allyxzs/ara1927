@@ -1,0 +1,25 @@
+{
+  "sparkling": true,
+  "parts": [
+    {
+      "name": "orange juice",
+      "ml": 120
+    },
+    {
+      "name": "pineapple juice",
+      "ml": 80
+    },
+    {
+      "name": "lime juice",
+      "ml": 20
+    },
+    {
+      "name": "mint syrup",
+      "ml": 15
+    },
+    {
+      "name": "sparkling water",
+      "ml": 100
+    }
+  ]
+}
